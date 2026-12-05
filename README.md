@@ -14,6 +14,13 @@ The exhibit does not use the Audrey's original software or need the long-dead
 screens made from the Audrey's own interface art. Visitors use the real
 buttons, the knob and the touchscreen.
 
+## On display
+
+<img src="docs/images/on-display.jpg" alt="The Audrey on its museum shelf, showing the welcome screen, next to its original box, manual and stylus" width="500">
+
+The Audrey on its shelf at the museum, next to its original box, manual
+and stylus.
+
 ## What visitors see
 
 **Slideshow.** When nobody is using the Audrey, it shows every screen in turn:
