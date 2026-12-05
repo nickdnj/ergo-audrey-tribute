@@ -90,7 +90,7 @@ power on
 
 The full build log, with the hardware findings (button scancodes, video
 modes, the flash install, sound), is in [docs/build-notes.md](docs/build-notes.md).
-Boot logs from the real Audrey are in [docs/hardware-logs/](docs/hardware-logs/).
+Boot logs from the real Audrey are in [docs/hardware-logs/](https://github.com/nickdnj/ergo-audrey-tribute/tree/main/docs/hardware-logs).
 
 ## Changing the exhibit
 
