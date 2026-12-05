@@ -1,0 +1,74 @@
+---- boot 
+HXFIX: HIMEMX moves without the KR-11
+HXFIX installed
+Audrey USB mouse and keyboard driver
+Packet driver on INT 60 
+No USB devices.
+Installed: keys go through the keyboard controller, the mouse through INT 15h.
+SHSUCDX by Jason Hood <jadoxa@yahoo.com.au>. | Derived from v1.4b by
+Version 3.08 (17 February, 2021). Freeware.  | John H. McCoy, October 2000,
+http://shsucdx.adoxa.vze.com/                | Sam Houston State University.
+
+SHSUCDX installed.
+  Drives Assigned
+Drive  Driver   Unit
+  E:   USBCD001   0
+DEVLOAD v3.25 - load DOS device drivers - license GNU General Public License 2
+(c) 1992-2011 David Woodhouse, Eric Auer (FreeDOS.org)
+
+Loading: C:\USBDRIVE.SYS
+USBDRIVE: the USB disk (card reader, memory stick) as a DOS drive
+USB disk is drive F:
+1 drives installed.
+Driver loaded.
+Audrey touchscreen mouse
+Calibration read from the file.
+Calibration: x 156 3769, y 3769 247
+A USB mouse (or other BIOS mouse) is passed on too.
+Installed: load CTMOUSE /P now for INT 33h.
+
+CuteMouse v2.1 beta4 [FreeDOS]
+Installed at PS/2 port
+Audrey IR keyboard driver
+Installed: keys go through the keyboard controller.
+Audrey buttons and LEDs
+Installed: keys go through the keyboard controller.
+Audrey USB mouse and keyboard driver
+Controller at, rev, ctrl, cmd, rh A, rh B, rh status, port 1, port 2: FE0B7000 00000110 000000BF 00000000 01000002 00000000 00000000 00000100 00000100 
+int status, HCCA, period ED, control head, control ED, done, frame left, frame, HCCA frame, HCCA done: 00000004 00127400 00000000 00127500 00000000 00000000 00000F6F 0000043F 0000043F 00000000 
+PCI: USB cmd/status, latency; GX1 cmd/status, 40h now, as found, 44h; CS5530 40h: 02800007 00000000 02800007 C100121E C100121E 00000000 47BE1089 
+No USB devices.
+Remedy last tried, remedy at the first transfer that worked (FF: none): 00000000 000000FF 
+Reports: 0, errors: 0, mouse packets: 0, scancodes: 0
+Packet driver: INT 60 
+No USB Ethernet adapter (CDC-ECM).
+Audrey IR keyboard driver
+Mode:          keyboard controller
+Frames:        0
+Bad frames:    0
+Overruns:      0
+Scancodes:     0
+Dropped:       0
+Not taken:     0
+Low battery:   0
+Re-armed:      0
+Last keys:     00 00 00 00 00 00 00 00 
+Audrey buttons and LEDs
+Pins: 00800000 (at install: 00800000)
+Held:
+Mail LED: off, top LED: off
+Screen: on
+Presses: 0, keys sent: 0
+Volume: 40 %, codec registers at (0: none) 40011000
+Audrey modem DOS loader 0.1.1 (clean-room, experimental hardware support)
+Modem PCI 00:10.0, BAR0 raw=00000008 decoded=00000000
+PCI command=0000 pin=1 interrupt-line=0
+CS5530 PCI 00:12.0 INTB route=8 ELCR=00:00 PICmask=DF:B0
+LCDFIX: the LCD back on after a video mode change
+LCDFIX: CRTC 4Fh = 00h, 50h = 03h as found
+LCDFIX: not booted from the flash: video BIOS left as it is
+LCDFIX: VBE's 640x480 modes at 75 Hz, as under QNX
+LCDFIX installed
+FAULT: where a GEOS KR-11 or KR-12 happened
+FAULT: frame buffer at 40800000, pitch 0500
+FAULT installed

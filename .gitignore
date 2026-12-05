@@ -1,0 +1,10 @@
+.DS_Store
+__pycache__/
+*.pyc
+build/
+# 3Com art and sounds, made from the firmware by the scripts: never committed
+src/audrey-app/exhibit/*.BMP
+src/audrey-app/exhibit/*.WAV
+*.img
+*.afs
+*.cf

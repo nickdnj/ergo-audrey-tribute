@@ -1,0 +1,128 @@
+---- probe 
+---- KEYTEST: Mail Browser Address Calendar Setup Knob KnobR KnobL Vol+ Vol- Sleep 
+Scancodes from port 60h (Esc ends; 20 s idle ends):
+No key for 20 seconds.
+---- BUTTONS /S 
+Audrey buttons and LEDs
+Pins: 00800000 (at install: 00800000)
+Held:
+Mail LED: off, top LED: off
+Screen: on
+Presses: 0, keys sent: 0
+Volume: 40 %, codec registers at (0: none) 40011000
+---- VESAINFO 
+VESAINFO: VBE version 0200, video memory 1984 KiB
+mode 0100 640x400x8 attr 009F model 4 pitch 640 gran 64 winA A000 lfb 40800000
+mode 0101 640x480x8 attr 009F model 4 pitch 640 gran 64 winA A000 lfb 40800000
+mode 0102 800x600x4 attr 001F model 3 pitch 100 gran 64 winA A000 lfb 00000000
+mode 0103 800x600x8 attr 009F model 4 pitch 800 gran 64 winA A000 lfb 40800000
+mode 0104 1024x768x4 attr 001F model 3 pitch 128 gran 64 winA A000 lfb 00000000
+mode 0105 1024x768x8 attr 009F model 4 pitch 1024 gran 64 winA A000 lfb 40800000
+mode 0106 1280x1024x4 attr 001F model 3 pitch 160 gran 64 winA A000 lfb 00000000
+mode 0107 1280x1024x8 attr 009F model 4 pitch 1280 gran 64 winA A000 lfb 40800000
+mode 0108 80x60x4 attr 008F model 0 pitch 160 gran 32 winA B800 lfb 40800000
+mode 0109 132x25x4 attr 008F model 0 pitch 264 gran 32 winA B800 lfb 40800000
+mode 010A 132x43x4 attr 008F model 0 pitch 264 gran 32 winA B800 lfb 40800000
+mode 010B 132x50x4 attr 008F model 0 pitch 264 gran 32 winA B800 lfb 40800000
+mode 010C 132x60x4 attr 008F model 0 pitch 264 gran 32 winA B800 lfb 40800000
+mode 010D 320x200x15 attr 009F model 6 pitch 640 gran 64 winA A000 lfb 40800000
+mode 010E 320x200x16 attr 009F model 6 pitch 640 gran 64 winA A000 lfb 40800000
+mode 0110 640x480x15 attr 009F model 6 pitch 1280 gran 64 winA A000 lfb 40800000
+mode 0111 640x480x16 attr 009F model 6 pitch 1280 gran 64 winA A000 lfb 40800000
+mode 0113 800x600x15 attr 009F model 6 pitch 1600 gran 64 winA A000 lfb 40800000
+mode 0114 800x600x16 attr 009F model 6 pitch 1600 gran 64 winA A000 lfb 40800000
+mode 0116 1024x768x15 attr 009F model 6 pitch 2048 gran 64 winA A000 lfb 40800000
+mode 0117 1024x768x16 attr 009F model 6 pitch 2048 gran 64 winA A000 lfb 40800000
+mode 0120 320x200x8 attr 009F model 4 pitch 320 gran 64 winA A000 lfb 40800000
+mode 0121 320x240x8 attr 009F model 4 pitch 320 gran 64 winA A000 lfb 40800000
+mode 0122 320x240x15 attr 009F model 6 pitch 640 gran 64 winA A000 lfb 40800000
+mode 0123 320x240x16 attr 009F model 6 pitch 640 gran 64 winA A000 lfb 40800000
+mode 0125 400x300x8 attr 009F model 4 pitch 400 gran 64 winA A000 lfb 40800000
+mode 0126 400x300x15 attr 009F model 6 pitch 800 gran 64 winA A000 lfb 40800000
+mode 0127 400x300x16 attr 009F model 6 pitch 800 gran 64 winA A000 lfb 40800000
+mode 0129 512x384x8 attr 009F model 4 pitch 512 gran 64 winA A000 lfb 40800000
+mode 012A 512x384x15 attr 009F model 6 pitch 1024 gran 64 winA A000 lfb 40800000
+mode 012B 512x384x16 attr 009F model 6 pitch 1024 gran 64 winA A000 lfb 40800000
+mode 012D 640x400x15 attr 009F model 6 pitch 1280 gran 64 winA A000 lfb 40800000
+mode 012E 640x400x16 attr 009F model 6 pitch 1280 gran 64 winA A000 lfb 40800000
+VESAINFO: drawing test pattern in mode 0111
+VESAINFO: test pattern shown for 5 seconds
+---- done 
+---- probe 
+---- KEYTEST: Mail Browser Address Calendar Setup Knob KnobR KnobL Vol+ Vol- Sleep 
+Scancodes from port 60h (Esc ends; 20 s idle ends):
+3D
+BD
+3E
+BE
+3F
+BF
+40
+C0
+41
+C1
+1C
+9C
+E0 50
+E0 D0
+E0 50
+E0 D0
+E0 50
+E0 D0
+E0 50
+E0 D0
+E0 48
+E0 C8
+E0 48
+E0 C8
+E0 48
+E0 C8
+E0 48
+E0 C8
+No key for 20 seconds.
+---- BUTTONS /S 
+Audrey buttons and LEDs
+Pins: 00800000 (at install: 00800000)
+Held:
+Mail LED: off, top LED: off
+Screen: on
+Presses: 6, keys sent: 14
+Volume: 40 %, codec registers at (0: none) 40011000
+---- VESAINFO 
+VESAINFO: VBE version 0200, video memory 1984 KiB
+mode 0100 640x400x8 attr 009F model 4 pitch 640 gran 64 winA A000 lfb 40800000
+mode 0101 640x480x8 attr 009F model 4 pitch 640 gran 64 winA A000 lfb 40800000
+mode 0102 800x600x4 attr 001F model 3 pitch 100 gran 64 winA A000 lfb 00000000
+mode 0103 800x600x8 attr 009F model 4 pitch 800 gran 64 winA A000 lfb 40800000
+mode 0104 1024x768x4 attr 001F model 3 pitch 128 gran 64 winA A000 lfb 00000000
+mode 0105 1024x768x8 attr 009F model 4 pitch 1024 gran 64 winA A000 lfb 40800000
+mode 0106 1280x1024x4 attr 001F model 3 pitch 160 gran 64 winA A000 lfb 00000000
+mode 0107 1280x1024x8 attr 009F model 4 pitch 1280 gran 64 winA A000 lfb 40800000
+mode 0108 80x60x4 attr 008F model 0 pitch 160 gran 32 winA B800 lfb 40800000
+mode 0109 132x25x4 attr 008F model 0 pitch 264 gran 32 winA B800 lfb 40800000
+mode 010A 132x43x4 attr 008F model 0 pitch 264 gran 32 winA B800 lfb 40800000
+mode 010B 132x50x4 attr 008F model 0 pitch 264 gran 32 winA B800 lfb 40800000
+mode 010C 132x60x4 attr 008F model 0 pitch 264 gran 32 winA B800 lfb 40800000
+mode 010D 320x200x15 attr 009F model 6 pitch 640 gran 64 winA A000 lfb 40800000
+mode 010E 320x200x16 attr 009F model 6 pitch 640 gran 64 winA A000 lfb 40800000
+mode 0110 640x480x15 attr 009F model 6 pitch 1280 gran 64 winA A000 lfb 40800000
+mode 0111 640x480x16 attr 009F model 6 pitch 1280 gran 64 winA A000 lfb 40800000
+mode 0113 800x600x15 attr 009F model 6 pitch 1600 gran 64 winA A000 lfb 40800000
+mode 0114 800x600x16 attr 009F model 6 pitch 1600 gran 64 winA A000 lfb 40800000
+mode 0116 1024x768x15 attr 009F model 6 pitch 2048 gran 64 winA A000 lfb 40800000
+mode 0117 1024x768x16 attr 009F model 6 pitch 2048 gran 64 winA A000 lfb 40800000
+mode 0120 320x200x8 attr 009F model 4 pitch 320 gran 64 winA A000 lfb 40800000
+mode 0121 320x240x8 attr 009F model 4 pitch 320 gran 64 winA A000 lfb 40800000
+mode 0122 320x240x15 attr 009F model 6 pitch 640 gran 64 winA A000 lfb 40800000
+mode 0123 320x240x16 attr 009F model 6 pitch 640 gran 64 winA A000 lfb 40800000
+mode 0125 400x300x8 attr 009F model 4 pitch 400 gran 64 winA A000 lfb 40800000
+mode 0126 400x300x15 attr 009F model 6 pitch 800 gran 64 winA A000 lfb 40800000
+mode 0127 400x300x16 attr 009F model 6 pitch 800 gran 64 winA A000 lfb 40800000
+mode 0129 512x384x8 attr 009F model 4 pitch 512 gran 64 winA A000 lfb 40800000
+mode 012A 512x384x15 attr 009F model 6 pitch 1024 gran 64 winA A000 lfb 40800000
+mode 012B 512x384x16 attr 009F model 6 pitch 1024 gran 64 winA A000 lfb 40800000
+mode 012D 640x400x15 attr 009F model 6 pitch 1280 gran 64 winA A000 lfb 40800000
+mode 012E 640x400x16 attr 009F model 6 pitch 1280 gran 64 winA A000 lfb 40800000
+VESAINFO: drawing test pattern in mode 0111
+VESAINFO: test pattern shown for 5 seconds
+---- done 

@@ -1,0 +1,42 @@
+; Audrey exhibit playlist. One screen per line:
+;
+;   BUTTON   SECONDS   FILE   [STRIP]
+;
+; BUTTON is MAIL, BROWSER, ADDRESS, DATEBOOK, ACTIONS, CHANNEL, HOME, or
+; - for none. Pressing that button on Audrey's side jumps to the first
+; screen marked with it. Turning Audrey's knob goes to the next or previous
+; CHANNEL screen, like changing channels on an old TV; pressing the knob
+; goes back to the HOME screen.
+;
+; SECONDS is how long the screen shows when nobody is touching Audrey.
+; FILE is a 640x480 BMP on this card (256-color or 24-bit), with a DOS
+; name (8 letters at most, then .BMP). STRIP, for channels, is the same
+; screen with the channel filmstrip showing; it appears first, for about
+; 2.5 seconds. Lines starting with ; are notes.
+;
+; When nobody is using her, Audrey shows every screen in turn (a
+; slideshow). The first touch, any button, the knob, or a tap on the
+; screen, only wakes her: the HOME screen comes up, and visitors start
+; there. IDLE is how long she waits after the last touch before going back
+; to the slideshow (10 to 3600 seconds). TOUCH 0 makes her ignore taps on
+; the screen (use it if the touchscreen wakes her by itself); TOUCH 1 is
+; the default.
+;
+; To change the exhibit: put this card in any computer, copy your BMP
+; here, add a line, save. No other software is needed.
+
+IDLE       60
+TOUCH      1
+
+-          6    BOOT.BMP
+HOME       14   WELCOME.BMP
+MAIL       16   MAIL.BMP
+DATEBOOK   16   DATEBOOK.BMP
+CHANNEL    14   CH1.BMP   CH1S.BMP
+ADDRESS    14   ADDRESS.BMP
+CHANNEL    16   CH2.BMP   CH2S.BMP
+BROWSER    14   BROWSER.BMP
+CHANNEL    16   CH3.BMP   CH3S.BMP
+ACTIONS    14   ACTIONS.BMP
+CHANNEL    16   CH4.BMP   CH4S.BMP
+CHANNEL    16   CH5.BMP   CH5S.BMP

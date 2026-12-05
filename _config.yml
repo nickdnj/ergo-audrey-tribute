@@ -1,0 +1,6 @@
+title: "Ergo Audrey: switched back on"
+description: A museum tribute exhibit running on a real 3Com Ergo Audrey
+theme: jekyll-theme-cayman
+exclude:
+  - scripts
+  - src

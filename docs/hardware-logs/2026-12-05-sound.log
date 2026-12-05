@@ -1,0 +1,8 @@
+Sound Blaster (BLASTER or default): port 0220h, IRQ 7, DMA 1, 16-bit DMA 5
+Sound: ready
+DSP version 4.12 (Sound Blaster 16: 8/16-bit, mono/stereo)
+  WAKEUP.WAV: 21452 bytes, 11025 Hz, 16-bit mono
+  MENUOPEN.WAV: 6908 bytes, 11025 Hz, 16-bit stereo
+  SCROLLDN.WAV: 2408 bytes, 11025 Hz, 16-bit stereo
+  SCROLLUP.WAV: 2172 bytes, 11025 Hz, 16-bit stereo
+Sound test: the DMA transfer did not finish within 3 seconds (probably silent)
