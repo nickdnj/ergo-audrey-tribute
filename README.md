@@ -228,6 +228,12 @@ silent by choice.
   for its Audrey photos, and the **3Com Audrey manual**, which the screens
   follow.
 
+## License
+
+The code and text in this repository are under the [MIT License](LICENSE).
+The screenshots contain 3Com's Audrey artwork, which is not ours to
+license. The PC/GEOS kit, FreeDOS and CuteMouse keep their own licenses.
+
 3Com, Ergo, Audrey and the Audrey artwork are trademarks or property of
 their owners. This is an independent tribute, not affiliated with or
 endorsed by them.
